@@ -1,0 +1,9 @@
+{
+  "time": "iso8601",
+  "temperature_2m": "\u00c2\u00b0C",
+  "relative_humidity_2m": "%",
+  "precipitation": "mm",
+  "rain": "mm",
+  "snowfall": "cm",
+  "wind_speed_10m": "km/h"
+}

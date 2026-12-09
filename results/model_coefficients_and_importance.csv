@@ -1,0 +1,469 @@
+scale,rider,model,feature,value
+daily,total,Ridge,calendar__weekday_0,-3478.591192827486
+daily,total,Ridge,calendar__weekday_1,3463.370868297599
+daily,total,Ridge,calendar__weekday_2,4549.0106058683705
+daily,total,Ridge,calendar__weekday_3,4419.075150272015
+daily,total,Ridge,calendar__weekday_4,3669.2313412720614
+daily,total,Ridge,calendar__weekday_5,-1264.4828519273065
+daily,total,Ridge,calendar__weekday_6,-11357.613920955273
+daily,total,Ridge,calendar__month_1,-8322.58817269406
+daily,total,Ridge,calendar__month_2,-7575.590169074193
+daily,total,Ridge,calendar__month_3,-4642.389653740314
+daily,total,Ridge,calendar__month_4,-2114.2938804404534
+daily,total,Ridge,calendar__month_5,1947.3253785205789
+daily,total,Ridge,calendar__month_6,1477.348780294493
+daily,total,Ridge,calendar__month_7,-6897.8492341197625
+daily,total,Ridge,calendar__month_8,-3483.724880473337
+daily,total,Ridge,calendar__month_9,11466.48079155301
+daily,total,Ridge,calendar__month_10,16343.807901904458
+daily,total,Ridge,calendar__month_11,5348.967826230921
+daily,total,Ridge,calendar__month_12,-3547.494687961389
+daily,total,Ridge,calendar__holiday_0,6443.057002878377
+daily,total,Ridge,calendar__holiday_1,-6443.057002878368
+daily,total,Ridge,weather__temperature_2m,31711.21727540524
+daily,total,Ridge,weather__relative_humidity_2m,-7325.880820210412
+daily,total,Ridge,weather__precipitation,-4601.154113976864
+daily,total,Ridge,weather__rain,-4383.951737155507
+daily,total,Ridge,weather__snowfall,-1574.3986489015156
+daily,total,Ridge,weather__wind_speed_10m,-4016.825369276173
+daily,total,Random forest,calendar__weekday_0,0.003669414630449183
+daily,total,Random forest,calendar__weekday_1,0.00010146516034647231
+daily,total,Random forest,calendar__weekday_2,0.0002786865078380065
+daily,total,Random forest,calendar__weekday_3,1.040169829432212e-05
+daily,total,Random forest,calendar__weekday_4,5.401204283915665e-05
+daily,total,Random forest,calendar__weekday_5,3.519769051253137e-05
+daily,total,Random forest,calendar__weekday_6,0.00605205562872667
+daily,total,Random forest,calendar__month_1,0.0007450216167827668
+daily,total,Random forest,calendar__month_2,0.0002216626676826151
+daily,total,Random forest,calendar__month_3,0.00013194198157452688
+daily,total,Random forest,calendar__month_4,0.0006206798977491015
+daily,total,Random forest,calendar__month_5,0.0005953773943111515
+daily,total,Random forest,calendar__month_6,0.000569526679767576
+daily,total,Random forest,calendar__month_7,0.0002235433252165179
+daily,total,Random forest,calendar__month_8,0.00012110808526797277
+daily,total,Random forest,calendar__month_9,0.0017604793850710555
+daily,total,Random forest,calendar__month_10,0.00282375416828333
+daily,total,Random forest,calendar__month_11,0.0
+daily,total,Random forest,calendar__month_12,0.0
+daily,total,Random forest,calendar__holiday_0,0.0
+daily,total,Random forest,calendar__holiday_1,0.0
+daily,total,Random forest,weather__temperature_2m,0.8307272025111879
+daily,total,Random forest,weather__relative_humidity_2m,0.03349416399601648
+daily,total,Random forest,weather__precipitation,0.06641561165989293
+daily,total,Random forest,weather__rain,0.041898124814894674
+daily,total,Random forest,weather__snowfall,0.0016927855596828923
+daily,total,Random forest,weather__wind_speed_10m,0.007757782897612099
+daily,member,Ridge,calendar__weekday_0,-508.0037479416233
+daily,member,Ridge,calendar__weekday_1,6043.73028517012
+daily,member,Ridge,calendar__weekday_2,6805.588431018427
+daily,member,Ridge,calendar__weekday_3,5888.685293189166
+daily,member,Ridge,calendar__weekday_4,2917.1310417159093
+daily,member,Ridge,calendar__weekday_5,-7165.121052595957
+daily,member,Ridge,calendar__weekday_6,-13982.01025055602
+daily,member,Ridge,calendar__month_1,-6745.430268742265
+daily,member,Ridge,calendar__month_2,-5250.998293194664
+daily,member,Ridge,calendar__month_3,-2858.02382114893
+daily,member,Ridge,calendar__month_4,-1316.4536872787394
+daily,member,Ridge,calendar__month_5,1350.3261759756117
+daily,member,Ridge,calendar__month_6,1057.7394651841132
+daily,member,Ridge,calendar__month_7,-6444.962676442234
+daily,member,Ridge,calendar__month_8,-4045.082715259856
+daily,member,Ridge,calendar__month_9,8862.22057713746
+daily,member,Ridge,calendar__month_10,13232.410951274293
+daily,member,Ridge,calendar__month_11,5125.680995169286
+daily,member,Ridge,calendar__month_12,-2967.426702674138
+daily,member,Ridge,calendar__holiday_0,6988.071670392331
+daily,member,Ridge,calendar__holiday_1,-6988.071670392332
+daily,member,Ridge,weather__temperature_2m,21909.09304262837
+daily,member,Ridge,weather__relative_humidity_2m,-5355.911034884747
+daily,member,Ridge,weather__precipitation,-3680.0872011647775
+daily,member,Ridge,weather__rain,-3449.556156790799
+daily,member,Ridge,weather__snowfall,-1555.2330994784884
+daily,member,Ridge,weather__wind_speed_10m,-2851.77419079632
+daily,member,Random forest,calendar__weekday_0,0.008530066095727599
+daily,member,Random forest,calendar__weekday_1,0.00042727817389545593
+daily,member,Random forest,calendar__weekday_2,0.0024561681954704435
+daily,member,Random forest,calendar__weekday_3,0.0005975834604606095
+daily,member,Random forest,calendar__weekday_4,0.00018997531240218374
+daily,member,Random forest,calendar__weekday_5,0.014516324096213768
+daily,member,Random forest,calendar__weekday_6,0.04686920903778241
+daily,member,Random forest,calendar__month_1,0.0006913612244449805
+daily,member,Random forest,calendar__month_2,0.00020168207475035262
+daily,member,Random forest,calendar__month_3,4.983491336087017e-05
+daily,member,Random forest,calendar__month_4,0.0002512775051184016
+daily,member,Random forest,calendar__month_5,0.0010106811527389602
+daily,member,Random forest,calendar__month_6,0.0002545503205515886
+daily,member,Random forest,calendar__month_7,0.0006241230079868099
+daily,member,Random forest,calendar__month_8,4.264158738546474e-05
+daily,member,Random forest,calendar__month_9,0.001372920258781026
+daily,member,Random forest,calendar__month_10,0.0006309435956314806
+daily,member,Random forest,calendar__month_11,5.503916650409253e-05
+daily,member,Random forest,calendar__month_12,0.0
+daily,member,Random forest,calendar__holiday_0,0.0
+daily,member,Random forest,calendar__holiday_1,0.0
+daily,member,Random forest,weather__temperature_2m,0.7475001119227859
+daily,member,Random forest,weather__relative_humidity_2m,0.03269301799445796
+daily,member,Random forest,weather__precipitation,0.07402822141700317
+daily,member,Random forest,weather__rain,0.0564360903081479
+daily,member,Random forest,weather__snowfall,0.001796366431343397
+daily,member,Random forest,weather__wind_speed_10m,0.008774532747055239
+daily,casual,Ridge,calendar__weekday_0,-4234.59472369943
+daily,casual,Ridge,calendar__weekday_1,-3529.0948487506125
+daily,casual,Ridge,calendar__weekday_2,-3106.6458407668288
+daily,casual,Ridge,calendar__weekday_3,-1988.485690535274
+daily,casual,Ridge,calendar__weekday_4,1094.2094984185856
+daily,casual,Ridge,calendar__weekday_5,8114.753163031198
+daily,casual,Ridge,calendar__weekday_6,3649.858442303252
+daily,casual,Ridge,calendar__month_1,-2223.7595441193034
+daily,casual,Ridge,calendar__month_2,-3577.4544893860048
+daily,casual,Ridge,calendar__month_3,-2891.751820623499
+daily,casual,Ridge,calendar__month_4,-1372.5198613091252
+daily,casual,Ridge,calendar__month_5,654.7594722951982
+daily,casual,Ridge,calendar__month_6,79.68085620327773
+daily,casual,Ridge,calendar__month_7,-1167.3937686040965
+daily,casual,Ridge,calendar__month_8,717.241531481044
+daily,casual,Ridge,calendar__month_9,4929.223580596705
+daily,casual,Ridge,calendar__month_10,5718.270943357413
+daily,casual,Ridge,calendar__month_11,46.04566221052642
+daily,casual,Ridge,calendar__month_12,-912.3425621015783
+daily,casual,Ridge,calendar__holiday_0,-1556.9326032567983
+daily,casual,Ridge,calendar__holiday_1,1556.9326032568067
+daily,casual,Ridge,weather__temperature_2m,10056.683202562324
+daily,casual,Ridge,weather__relative_humidity_2m,-2412.5941722662465
+daily,casual,Ridge,weather__precipitation,-758.115092811405
+daily,casual,Ridge,weather__rain,-904.5550326657246
+daily,casual,Ridge,weather__snowfall,118.03428720640592
+daily,casual,Ridge,weather__wind_speed_10m,-1245.9670109225578
+daily,casual,Random forest,calendar__weekday_0,0.0007069914735095385
+daily,casual,Random forest,calendar__weekday_1,0.0006515287393716312
+daily,casual,Random forest,calendar__weekday_2,0.0004399135407254477
+daily,casual,Random forest,calendar__weekday_3,0.0010798751295670655
+daily,casual,Random forest,calendar__weekday_4,0.009206031999980895
+daily,casual,Random forest,calendar__weekday_5,0.07578328294723126
+daily,casual,Random forest,calendar__weekday_6,0.027510761579684836
+daily,casual,Random forest,calendar__month_1,0.00013156848718684115
+daily,casual,Random forest,calendar__month_2,9.656254301155484e-05
+daily,casual,Random forest,calendar__month_3,0.0004193172754961302
+daily,casual,Random forest,calendar__month_4,0.0007333529598995104
+daily,casual,Random forest,calendar__month_5,0.0007651006004375879
+daily,casual,Random forest,calendar__month_6,0.0002025781632449303
+daily,casual,Random forest,calendar__month_7,1.4176818633349193e-05
+daily,casual,Random forest,calendar__month_8,7.850523990441598e-05
+daily,casual,Random forest,calendar__month_9,0.0001895647579521521
+daily,casual,Random forest,calendar__month_10,0.0015374626215438364
+daily,casual,Random forest,calendar__month_11,0.0006186621833505654
+daily,casual,Random forest,calendar__month_12,0.00028742590594788177
+daily,casual,Random forest,calendar__holiday_0,0.0009296122415329103
+daily,casual,Random forest,calendar__holiday_1,0.0011802139539839117
+daily,casual,Random forest,weather__temperature_2m,0.7705878796652263
+daily,casual,Random forest,weather__relative_humidity_2m,0.040119750670793375
+daily,casual,Random forest,weather__precipitation,0.02753552109719684
+daily,casual,Random forest,weather__rain,0.027875997827198355
+daily,casual,Random forest,weather__snowfall,0.000258575149168825
+daily,casual,Random forest,weather__wind_speed_10m,0.011059786428219842
+hourly,total,Ridge,calendar__weekday_0,-106.87524477892185
+hourly,total,Ridge,calendar__weekday_1,166.52395020417032
+hourly,total,Ridge,calendar__weekday_2,256.67769324875735
+hourly,total,Ridge,calendar__weekday_3,283.3675632787223
+hourly,total,Ridge,calendar__weekday_4,197.3587677346873
+hourly,total,Ridge,calendar__weekday_5,-131.1678772019274
+hourly,total,Ridge,calendar__weekday_6,-665.8848524921224
+hourly,total,Ridge,calendar__month_1,-160.60979755622097
+hourly,total,Ridge,calendar__month_2,-224.16363580510347
+hourly,total,Ridge,calendar__month_3,-332.68617125343553
+hourly,total,Ridge,calendar__month_4,-264.90822283111635
+hourly,total,Ridge,calendar__month_5,10.006777684011553
+hourly,total,Ridge,calendar__month_6,-252.2023957028362
+hourly,total,Ridge,calendar__month_7,-889.5035567494957
+hourly,total,Ridge,calendar__month_8,-604.6276081709873
+hourly,total,Ridge,calendar__month_9,923.250974044834
+hourly,total,Ridge,calendar__month_10,1279.8948750289642
+hourly,total,Ridge,calendar__month_11,447.94688083421056
+hourly,total,Ridge,calendar__month_12,67.60188049928564
+hourly,total,Ridge,calendar__holiday_0,588.2387093818566
+hourly,total,Ridge,calendar__holiday_1,-588.238709381426
+hourly,total,Ridge,calendar__hour_of_day_0,-2862.83991244843
+hourly,total,Ridge,calendar__hour_of_day_1,-3384.906639179545
+hourly,total,Ridge,calendar__hour_of_day_2,-3632.069259572605
+hourly,total,Ridge,calendar__hour_of_day_3,-3743.5278885520497
+hourly,total,Ridge,calendar__hour_of_day_4,-3686.903172830512
+hourly,total,Ridge,calendar__hour_of_day_5,-3150.3057983540725
+hourly,total,Ridge,calendar__hour_of_day_6,-1708.9191520458294
+hourly,total,Ridge,calendar__hour_of_day_7,758.7217204060979
+hourly,total,Ridge,calendar__hour_of_day_8,3168.485110240438
+hourly,total,Ridge,calendar__hour_of_day_9,1585.6491083407632
+hourly,total,Ridge,calendar__hour_of_day_10,238.34005088734577
+hourly,total,Ridge,calendar__hour_of_day_11,378.6489493657482
+hourly,total,Ridge,calendar__hour_of_day_12,814.1843356848632
+hourly,total,Ridge,calendar__hour_of_day_13,951.3266803089317
+hourly,total,Ridge,calendar__hour_of_day_14,1430.9925109760466
+hourly,total,Ridge,calendar__hour_of_day_15,2035.619193600204
+hourly,total,Ridge,calendar__hour_of_day_16,2860.71994470127
+hourly,total,Ridge,calendar__hour_of_day_17,5062.316183051689
+hourly,total,Ridge,calendar__hour_of_day_18,4507.778385044929
+hourly,total,Ridge,calendar__hour_of_day_19,2219.217159632184
+hourly,total,Ridge,calendar__hour_of_day_20,337.4815379593858
+hourly,total,Ridge,calendar__hour_of_day_21,-783.4925522226204
+hourly,total,Ridge,calendar__hour_of_day_22,-1318.0474453456209
+hourly,total,Ridge,calendar__hour_of_day_23,-2078.4690496501266
+hourly,total,Ridge,weather__temperature_2m,1691.0055065550353
+hourly,total,Ridge,weather__relative_humidity_2m,-740.2446706753046
+hourly,total,Ridge,weather__precipitation,197.30204499423314
+hourly,total,Ridge,weather__rain,-512.3477237060933
+hourly,total,Ridge,weather__snowfall,-67.8493395472733
+hourly,total,Ridge,weather__wind_speed_10m,-173.89983010942188
+hourly,total,Random forest,calendar__weekday_0,0.0021288908909823847
+hourly,total,Random forest,calendar__weekday_1,0.0014846996247712427
+hourly,total,Random forest,calendar__weekday_2,0.0012702430994519013
+hourly,total,Random forest,calendar__weekday_3,0.0010727532662007664
+hourly,total,Random forest,calendar__weekday_4,0.0035483644124364834
+hourly,total,Random forest,calendar__weekday_5,0.026176666109478056
+hourly,total,Random forest,calendar__weekday_6,0.026991225870417898
+hourly,total,Random forest,calendar__month_1,0.0005928795841713294
+hourly,total,Random forest,calendar__month_2,0.00027765034116481786
+hourly,total,Random forest,calendar__month_3,0.0010257241185774946
+hourly,total,Random forest,calendar__month_4,0.003481041423418676
+hourly,total,Random forest,calendar__month_5,0.0009946879363422426
+hourly,total,Random forest,calendar__month_6,0.0006256878541571599
+hourly,total,Random forest,calendar__month_7,0.0003841977569278265
+hourly,total,Random forest,calendar__month_8,0.0006979763621962004
+hourly,total,Random forest,calendar__month_9,0.0017150205521787138
+hourly,total,Random forest,calendar__month_10,0.002876291699463151
+hourly,total,Random forest,calendar__month_11,0.0012070385540733687
+hourly,total,Random forest,calendar__month_12,0.0006583420582369623
+hourly,total,Random forest,calendar__holiday_0,0.0018948744065869546
+hourly,total,Random forest,calendar__holiday_1,0.0015647026279044518
+hourly,total,Random forest,calendar__hour_of_day_0,0.022747819275570156
+hourly,total,Random forest,calendar__hour_of_day_1,0.026054616505829124
+hourly,total,Random forest,calendar__hour_of_day_2,0.025163772160455667
+hourly,total,Random forest,calendar__hour_of_day_3,0.023810271655925974
+hourly,total,Random forest,calendar__hour_of_day_4,0.022090479558724053
+hourly,total,Random forest,calendar__hour_of_day_5,0.021614978011965276
+hourly,total,Random forest,calendar__hour_of_day_6,0.01322659614201545
+hourly,total,Random forest,calendar__hour_of_day_7,0.008868641929119887
+hourly,total,Random forest,calendar__hour_of_day_8,0.03710224882622947
+hourly,total,Random forest,calendar__hour_of_day_9,0.010595913636065208
+hourly,total,Random forest,calendar__hour_of_day_10,0.0019308786909235645
+hourly,total,Random forest,calendar__hour_of_day_11,0.0021606271029034102
+hourly,total,Random forest,calendar__hour_of_day_12,0.002581947545580316
+hourly,total,Random forest,calendar__hour_of_day_13,0.003086559094473886
+hourly,total,Random forest,calendar__hour_of_day_14,0.0053820324208955165
+hourly,total,Random forest,calendar__hour_of_day_15,0.009236903337190508
+hourly,total,Random forest,calendar__hour_of_day_16,0.016316624477713853
+hourly,total,Random forest,calendar__hour_of_day_17,0.05803913119801611
+hourly,total,Random forest,calendar__hour_of_day_18,0.05488828278505552
+hourly,total,Random forest,calendar__hour_of_day_19,0.013747065444824515
+hourly,total,Random forest,calendar__hour_of_day_20,0.0026918124556366096
+hourly,total,Random forest,calendar__hour_of_day_21,0.005189195583620145
+hourly,total,Random forest,calendar__hour_of_day_22,0.009624721750710446
+hourly,total,Random forest,calendar__hour_of_day_23,0.01611478308803961
+hourly,total,Random forest,weather__temperature_2m,0.28033442132778796
+hourly,total,Random forest,weather__relative_humidity_2m,0.1944536894718283
+hourly,total,Random forest,weather__precipitation,0.011172860074412892
+hourly,total,Random forest,weather__rain,0.006351906587245091
+hourly,total,Random forest,weather__snowfall,6.29229376714984e-05
+hourly,total,Random forest,weather__wind_speed_10m,0.014689338374431841
+hourly,member,Ridge,calendar__weekday_0,65.19302519975048
+hourly,member,Ridge,calendar__weekday_1,317.46325597331185
+hourly,member,Ridge,calendar__weekday_2,390.50938075105114
+hourly,member,Ridge,calendar__weekday_3,361.99559211392705
+hourly,member,Ridge,calendar__weekday_4,152.37196275040654
+hourly,member,Ridge,calendar__weekday_5,-466.149089627178
+hourly,member,Ridge,calendar__weekday_6,-821.3841271753963
+hourly,member,Ridge,calendar__month_1,-155.81744914850375
+hourly,member,Ridge,calendar__month_2,-147.55431423433524
+hourly,member,Ridge,calendar__month_3,-209.38618942141994
+hourly,member,Ridge,calendar__month_4,-185.22511659630447
+hourly,member,Ridge,calendar__month_5,0.5331329165985589
+hourly,member,Ridge,calendar__month_6,-177.86058308919033
+hourly,member,Ridge,calendar__month_7,-769.8396374748742
+hourly,member,Ridge,calendar__month_8,-572.7837767851904
+hourly,member,Ridge,calendar__month_9,715.0304379109881
+hourly,member,Ridge,calendar__month_10,1042.7589449626323
+hourly,member,Ridge,calendar__month_11,446.27803969539997
+hourly,member,Ridge,calendar__month_12,13.8665112411409
+hourly,member,Ridge,calendar__holiday_0,648.1864628761463
+hourly,member,Ridge,calendar__holiday_1,-648.1864628762396
+hourly,member,Ridge,calendar__hour_of_day_0,-2509.140125969646
+hourly,member,Ridge,calendar__hour_of_day_1,-2921.100042346737
+hourly,member,Ridge,calendar__hour_of_day_2,-3103.69665807082
+hourly,member,Ridge,calendar__hour_of_day_3,-3181.41163524211
+hourly,member,Ridge,calendar__hour_of_day_4,-3128.811050957545
+hourly,member,Ridge,calendar__hour_of_day_5,-2638.8035481791744
+hourly,member,Ridge,calendar__hour_of_day_6,-1324.3838447187088
+hourly,member,Ridge,calendar__hour_of_day_7,912.1918468359363
+hourly,member,Ridge,calendar__hour_of_day_8,3118.2801110443984
+hourly,member,Ridge,calendar__hour_of_day_9,1577.8315944646813
+hourly,member,Ridge,calendar__hour_of_day_10,240.3553368988713
+hourly,member,Ridge,calendar__hour_of_day_11,251.00807517758003
+hourly,member,Ridge,calendar__hour_of_day_12,575.5902506537797
+hourly,member,Ridge,calendar__hour_of_day_13,660.3616859750962
+hourly,member,Ridge,calendar__hour_of_day_14,1022.9830645646815
+hourly,member,Ridge,calendar__hour_of_day_15,1529.9376518279823
+hourly,member,Ridge,calendar__hour_of_day_16,2328.070305774188
+hourly,member,Ridge,calendar__hour_of_day_17,4347.665507683126
+hourly,member,Ridge,calendar__hour_of_day_18,3845.3722652482147
+hourly,member,Ridge,calendar__hour_of_day_19,1862.2897107689992
+hourly,member,Ridge,calendar__hour_of_day_20,281.50032504446364
+hourly,member,Ridge,calendar__hour_of_day_21,-685.5693013407832
+hourly,member,Ridge,calendar__hour_of_day_22,-1197.7947593301392
+hourly,member,Ridge,calendar__hour_of_day_23,-1862.7267657860625
+hourly,member,Ridge,weather__temperature_2m,1179.4887585567337
+hourly,member,Ridge,weather__relative_humidity_2m,-527.0562328659084
+hourly,member,Ridge,weather__precipitation,198.01310753970478
+hourly,member,Ridge,weather__rain,-457.31708941330544
+hourly,member,Ridge,weather__snowfall,-81.22807512046019
+hourly,member,Ridge,weather__wind_speed_10m,-122.42906327655504
+hourly,member,Random forest,calendar__weekday_0,0.002593615685415546
+hourly,member,Random forest,calendar__weekday_1,0.0017548669457990698
+hourly,member,Random forest,calendar__weekday_2,0.0014516852031572648
+hourly,member,Random forest,calendar__weekday_3,0.0011315041017056515
+hourly,member,Random forest,calendar__weekday_4,0.004452659572507977
+hourly,member,Random forest,calendar__weekday_5,0.03677588318092912
+hourly,member,Random forest,calendar__weekday_6,0.03933951036751766
+hourly,member,Random forest,calendar__month_1,0.0007437961503835285
+hourly,member,Random forest,calendar__month_2,0.0003218165050673811
+hourly,member,Random forest,calendar__month_3,0.0009736379482486508
+hourly,member,Random forest,calendar__month_4,0.0025042777068179445
+hourly,member,Random forest,calendar__month_5,0.0009584989500203446
+hourly,member,Random forest,calendar__month_6,0.0005806802014988377
+hourly,member,Random forest,calendar__month_7,0.0005310165950305326
+hourly,member,Random forest,calendar__month_8,0.0009194111719691735
+hourly,member,Random forest,calendar__month_9,0.0017152297483189701
+hourly,member,Random forest,calendar__month_10,0.003521374539325337
+hourly,member,Random forest,calendar__month_11,0.001280458929387938
+hourly,member,Random forest,calendar__month_12,0.0007332426721956415
+hourly,member,Random forest,calendar__holiday_0,0.002378521123714694
+hourly,member,Random forest,calendar__holiday_1,0.00283638419007332
+hourly,member,Random forest,calendar__hour_of_day_0,0.0242189686411643
+hourly,member,Random forest,calendar__hour_of_day_1,0.026049821699123468
+hourly,member,Random forest,calendar__hour_of_day_2,0.02431813351210994
+hourly,member,Random forest,calendar__hour_of_day_3,0.022676439675089925
+hourly,member,Random forest,calendar__hour_of_day_4,0.020648510362354617
+hourly,member,Random forest,calendar__hour_of_day_5,0.020902232899442767
+hourly,member,Random forest,calendar__hour_of_day_6,0.012260050683431929
+hourly,member,Random forest,calendar__hour_of_day_7,0.01225682461888882
+hourly,member,Random forest,calendar__hour_of_day_8,0.05265901675403106
+hourly,member,Random forest,calendar__hour_of_day_9,0.01713247376334277
+hourly,member,Random forest,calendar__hour_of_day_10,0.002718139961570203
+hourly,member,Random forest,calendar__hour_of_day_11,0.0024877911104657325
+hourly,member,Random forest,calendar__hour_of_day_12,0.0020312747075309596
+hourly,member,Random forest,calendar__hour_of_day_13,0.00203747764766265
+hourly,member,Random forest,calendar__hour_of_day_14,0.003546661703808317
+hourly,member,Random forest,calendar__hour_of_day_15,0.008988970304825709
+hourly,member,Random forest,calendar__hour_of_day_16,0.018914820793667846
+hourly,member,Random forest,calendar__hour_of_day_17,0.06850893338390553
+hourly,member,Random forest,calendar__hour_of_day_18,0.06309722116553933
+hourly,member,Random forest,calendar__hour_of_day_19,0.01769731909114005
+hourly,member,Random forest,calendar__hour_of_day_20,0.0031335002569360727
+hourly,member,Random forest,calendar__hour_of_day_21,0.007082450634730228
+hourly,member,Random forest,calendar__hour_of_day_22,0.01171783340190493
+hourly,member,Random forest,calendar__hour_of_day_23,0.01741695493191937
+hourly,member,Random forest,weather__temperature_2m,0.22349640875196644
+hourly,member,Random forest,weather__relative_humidity_2m,0.17195581174856034
+hourly,member,Random forest,weather__precipitation,0.01364738339903325
+hourly,member,Random forest,weather__rain,0.006876936031210239
+hourly,member,Random forest,weather__snowfall,9.800781605111249e-05
+hourly,member,Random forest,weather__wind_speed_10m,0.013925559059507603
+hourly,casual,Ridge,calendar__weekday_0,-172.0682699793935
+hourly,casual,Ridge,calendar__weekday_1,-150.9393057698639
+hourly,casual,Ridge,calendar__weekday_2,-133.83168750301567
+hourly,casual,Ridge,calendar__weekday_3,-78.6280288359246
+hourly,casual,Ridge,calendar__weekday_4,44.98680498355916
+hourly,casual,Ridge,calendar__weekday_5,334.9812124245309
+hourly,casual,Ridge,calendar__weekday_6,155.49927468255214
+hourly,casual,Ridge,calendar__month_1,-4.792348411496076
+hourly,casual,Ridge,calendar__month_2,-76.60932157454884
+hourly,casual,Ridge,calendar__month_3,-123.2999818357915
+hourly,casual,Ridge,calendar__month_4,-79.6831062385907
+hourly,casual,Ridge,calendar__month_5,9.47364476363847
+hourly,casual,Ridge,calendar__month_6,-74.3418126174263
+hourly,casual,Ridge,calendar__month_7,-119.6639192784058
+hourly,casual,Ridge,calendar__month_8,-31.843831389572397
+hourly,casual,Ridge,calendar__month_9,208.22053613007105
+hourly,casual,Ridge,calendar__month_10,237.13593006254396
+hourly,casual,Ridge,calendar__month_11,1.6688411350345365
+hourly,casual,Ridge,calendar__month_12,53.73536925436902
+hourly,casual,Ridge,calendar__holiday_0,-59.94775349453762
+hourly,casual,Ridge,calendar__holiday_1,59.9477534945656
+hourly,casual,Ridge,calendar__hour_of_day_0,-353.69978647774263
+hourly,casual,Ridge,calendar__hour_of_day_1,-463.8065968317615
+hourly,casual,Ridge,calendar__hour_of_day_2,-528.3726015007404
+hourly,casual,Ridge,calendar__hour_of_day_3,-562.1162533088951
+hourly,casual,Ridge,calendar__hour_of_day_4,-558.0921218719217
+hourly,casual,Ridge,calendar__hour_of_day_5,-511.50225017385185
+hourly,casual,Ridge,calendar__hour_of_day_6,-384.53530732608016
+hourly,casual,Ridge,calendar__hour_of_day_7,-153.47012642879886
+hourly,casual,Ridge,calendar__hour_of_day_8,50.20499919708344
+hourly,casual,Ridge,calendar__hour_of_day_9,7.817513877116122
+hourly,casual,Ridge,calendar__hour_of_day_10,-2.015286010494558
+hourly,casual,Ridge,calendar__hour_of_day_11,127.64087418919532
+hourly,casual,Ridge,calendar__hour_of_day_12,238.59408503210963
+hourly,casual,Ridge,calendar__hour_of_day_13,290.9649943348607
+hourly,casual,Ridge,calendar__hour_of_day_14,408.0094464123958
+hourly,casual,Ridge,calendar__hour_of_day_15,505.68154177324993
+hourly,casual,Ridge,calendar__hour_of_day_16,532.6496389281086
+hourly,casual,Ridge,calendar__hour_of_day_17,714.6506753695775
+hourly,casual,Ridge,calendar__hour_of_day_18,662.4061197977404
+hourly,casual,Ridge,calendar__hour_of_day_19,356.92744886421553
+hourly,casual,Ridge,calendar__hour_of_day_20,55.981212915951495
+hourly,casual,Ridge,calendar__hour_of_day_21,-97.92325088080489
+hourly,casual,Ridge,calendar__hour_of_day_22,-120.252686014445
+hourly,casual,Ridge,calendar__hour_of_day_23,-215.7422838630222
+hourly,casual,Ridge,weather__temperature_2m,511.5167479983067
+hourly,casual,Ridge,weather__relative_humidity_2m,-213.18843780940762
+hourly,casual,Ridge,weather__precipitation,-0.7110625434508602
+hourly,casual,Ridge,weather__rain,-55.03063429476973
+hourly,casual,Ridge,weather__snowfall,13.37873557283171
+hourly,casual,Ridge,weather__wind_speed_10m,-51.47076683286824
+hourly,casual,Random forest,calendar__weekday_0,0.0012940710551972848
+hourly,casual,Random forest,calendar__weekday_1,0.0007764342915765693
+hourly,casual,Random forest,calendar__weekday_2,0.0007429622488446807
+hourly,casual,Random forest,calendar__weekday_3,0.0008780376665828177
+hourly,casual,Random forest,calendar__weekday_4,0.0067758049334884374
+hourly,casual,Random forest,calendar__weekday_5,0.05012726556888427
+hourly,casual,Random forest,calendar__weekday_6,0.02309110178202247
+hourly,casual,Random forest,calendar__month_1,0.00021637368358729163
+hourly,casual,Random forest,calendar__month_2,0.0002422610700464005
+hourly,casual,Random forest,calendar__month_3,0.0011166976676764894
+hourly,casual,Random forest,calendar__month_4,0.0044986075372142895
+hourly,casual,Random forest,calendar__month_5,0.0021711629022020283
+hourly,casual,Random forest,calendar__month_6,0.003553797963288316
+hourly,casual,Random forest,calendar__month_7,0.0009261433884789254
+hourly,casual,Random forest,calendar__month_8,0.0012134523849874615
+hourly,casual,Random forest,calendar__month_9,0.0028013046662590576
+hourly,casual,Random forest,calendar__month_10,0.0029493796484227836
+hourly,casual,Random forest,calendar__month_11,0.0009625614629110613
+hourly,casual,Random forest,calendar__month_12,0.0006147354449843287
+hourly,casual,Random forest,calendar__holiday_0,0.001589631450885549
+hourly,casual,Random forest,calendar__holiday_1,0.0016006999228272323
+hourly,casual,Random forest,calendar__hour_of_day_0,0.007221875920484549
+hourly,casual,Random forest,calendar__hour_of_day_1,0.009825749111420583
+hourly,casual,Random forest,calendar__hour_of_day_2,0.011164645766866332
+hourly,casual,Random forest,calendar__hour_of_day_3,0.011717752716410006
+hourly,casual,Random forest,calendar__hour_of_day_4,0.010659150696773525
+hourly,casual,Random forest,calendar__hour_of_day_5,0.010230763582283893
+hourly,casual,Random forest,calendar__hour_of_day_6,0.008254159501439502
+hourly,casual,Random forest,calendar__hour_of_day_7,0.0035017807844924314
+hourly,casual,Random forest,calendar__hour_of_day_8,0.002446686468890384
+hourly,casual,Random forest,calendar__hour_of_day_9,0.0010551644831582566
+hourly,casual,Random forest,calendar__hour_of_day_10,0.0013851009607250317
+hourly,casual,Random forest,calendar__hour_of_day_11,0.001636761272604006
+hourly,casual,Random forest,calendar__hour_of_day_12,0.0026924438798853474
+hourly,casual,Random forest,calendar__hour_of_day_13,0.0029854045990465494
+hourly,casual,Random forest,calendar__hour_of_day_14,0.004900227848704945
+hourly,casual,Random forest,calendar__hour_of_day_15,0.0075236899365824835
+hourly,casual,Random forest,calendar__hour_of_day_16,0.009356026020660739
+hourly,casual,Random forest,calendar__hour_of_day_17,0.022712098029264625
+hourly,casual,Random forest,calendar__hour_of_day_18,0.024949210185660636
+hourly,casual,Random forest,calendar__hour_of_day_19,0.01070790010600165
+hourly,casual,Random forest,calendar__hour_of_day_20,0.004401603786956156
+hourly,casual,Random forest,calendar__hour_of_day_21,0.00335824999310554
+hourly,casual,Random forest,calendar__hour_of_day_22,0.0013696045571293452
+hourly,casual,Random forest,calendar__hour_of_day_23,0.002881187069101365
+hourly,casual,Random forest,weather__temperature_2m,0.444002079695885
+hourly,casual,Random forest,weather__relative_humidity_2m,0.24299110268644347
+hourly,casual,Random forest,weather__precipitation,0.003899543898645194
+hourly,casual,Random forest,weather__rain,0.004044988789763397
+hourly,casual,Random forest,weather__snowfall,1.3688314285361304e-05
+hourly,casual,Random forest,weather__wind_speed_10m,0.01996887259696184

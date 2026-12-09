@@ -1,0 +1,172 @@
+scale,rider,model,feature,mae_increase,repeat_std
+daily,total,Ridge,weekday,1825.1823319690964,179.06290880248991
+daily,total,Ridge,month,3862.24629976262,601.5325612900057
+daily,total,Ridge,holiday,518.9934492942011,130.20465098098086
+daily,total,Ridge,temperature_2m,25757.823698135635,1901.6357006722787
+daily,total,Ridge,relative_humidity_2m,1170.1549991605038,367.4016034751722
+daily,total,Ridge,precipitation,1192.6230373341496,167.17970915243907
+daily,total,Ridge,rain,995.8025924772068,156.419307866961
+daily,total,Ridge,snowfall,278.9073072516374,101.09007263396238
+daily,total,Ridge,wind_speed_10m,1031.4342149258896,169.34106920439896
+daily,total,Random forest,weekday,563.6553089223438,145.43566706898852
+daily,total,Random forest,month,623.2228759988793,48.44311981644959
+daily,total,Random forest,holiday,-1.4551915228366853e-12,1.7822383544867467e-12
+daily,total,Random forest,temperature_2m,24817.939150588227,2204.8329461955373
+daily,total,Random forest,relative_humidity_2m,308.7420947200546,177.9001966003471
+daily,total,Random forest,precipitation,1403.5385707372006,310.32101540518056
+daily,total,Random forest,rain,878.1360174688482,248.54116824509737
+daily,total,Random forest,snowfall,28.52668738378852,13.257711880723916
+daily,total,Random forest,wind_speed_10m,-43.8938330398676,36.463003752208635
+daily,total,Gradient boosting,weekday,1940.18914046535,312.88863832602806
+daily,total,Gradient boosting,month,1380.0730885390446,168.79049726976592
+daily,total,Gradient boosting,holiday,0.0,0.0
+daily,total,Gradient boosting,temperature_2m,27801.673271395186,2032.7753202518782
+daily,total,Gradient boosting,relative_humidity_2m,1681.305742692785,315.30625155999354
+daily,total,Gradient boosting,precipitation,2574.8090012527005,655.1745634489499
+daily,total,Gradient boosting,rain,145.39187352158115,56.42689318516207
+daily,total,Gradient boosting,snowfall,55.726506777785104,24.154902737169166
+daily,total,Gradient boosting,wind_speed_10m,112.99253908638566,299.1783667336646
+daily,member,Ridge,weekday,3081.0670624723216,242.90719434971527
+daily,member,Ridge,month,2876.4975202820606,475.51723117119406
+daily,member,Ridge,holiday,558.3621975976461,141.14397089730804
+daily,member,Ridge,temperature_2m,16243.130020516397,1231.986022202589
+daily,member,Ridge,relative_humidity_2m,660.1576836681616,226.4060060688208
+daily,member,Ridge,precipitation,759.0960516441231,142.76052956000285
+daily,member,Ridge,rain,602.8547068778098,132.7659919010955
+daily,member,Ridge,snowfall,277.0550468673264,96.90773361439162
+daily,member,Ridge,wind_speed_10m,689.3471945555095,139.20274054437394
+daily,member,Random forest,weekday,2339.738747681428,266.4675033991351
+daily,member,Random forest,month,122.5052565735954,21.514929479241236
+daily,member,Random forest,holiday,-2.9103830456733705e-12,1.4551915228366855e-12
+daily,member,Random forest,temperature_2m,15276.33572742403,1324.166395560549
+daily,member,Random forest,relative_humidity_2m,243.38558377657682,54.404134887482705
+daily,member,Random forest,precipitation,538.1157836854975,115.60155568820421
+daily,member,Random forest,rain,512.7044462176607,294.4863610532106
+daily,member,Random forest,snowfall,18.290623414811126,10.978287235860941
+daily,member,Random forest,wind_speed_10m,33.06333223231413,45.770817974581526
+daily,member,Gradient boosting,weekday,3761.5685672512614,243.47811431863335
+daily,member,Gradient boosting,month,1359.326329265688,109.78938263448079
+daily,member,Gradient boosting,holiday,0.0,0.0
+daily,member,Gradient boosting,temperature_2m,17139.99103233172,1279.2402319882272
+daily,member,Gradient boosting,relative_humidity_2m,1066.1934499337076,201.8331649705132
+daily,member,Gradient boosting,precipitation,2132.216294841537,344.4459824692084
+daily,member,Gradient boosting,rain,180.64470957883896,71.38972209165654
+daily,member,Gradient boosting,snowfall,117.13822624167479,24.162417407985263
+daily,member,Gradient boosting,wind_speed_10m,356.6893140358614,204.89704569772152
+daily,casual,Ridge,weekday,2505.1357991531936,153.2143751055867
+daily,casual,Ridge,month,915.3902575403226,132.87105498840492
+daily,casual,Ridge,holiday,30.623832015895367,44.890922536838744
+daily,casual,Ridge,temperature_2m,8534.639004866913,712.8750423670028
+daily,casual,Ridge,relative_humidity_2m,608.9974347971468,178.44747162325427
+daily,casual,Ridge,precipitation,151.1305461133088,36.404427963856136
+daily,casual,Ridge,rain,164.71509933963245,35.66378823372704
+daily,casual,Ridge,snowfall,-18.933452682958706,4.284490505340068
+daily,casual,Ridge,wind_speed_10m,385.87984978336755,151.35724106161317
+daily,casual,Random forest,weekday,3233.5839878704423,121.39138093589833
+daily,casual,Random forest,month,-3.7212560072171983,5.350212563419096
+daily,casual,Random forest,holiday,59.0336126741322,30.354382794847908
+daily,casual,Random forest,temperature_2m,9959.790372541667,731.0494486508769
+daily,casual,Random forest,relative_humidity_2m,376.3743239744405,110.72014917270985
+daily,casual,Random forest,precipitation,281.407916995881,58.294374639923774
+daily,casual,Random forest,rain,301.2356364806689,45.311447565733395
+daily,casual,Random forest,snowfall,2.3735996149389393,2.215801205306697
+daily,casual,Random forest,wind_speed_10m,113.22006373415306,40.91499442038143
+daily,casual,Gradient boosting,weekday,3364.4825535931764,139.24307487750642
+daily,casual,Gradient boosting,month,-1.2197295526307244,65.28838929124916
+daily,casual,Gradient boosting,holiday,0.0,0.0
+daily,casual,Gradient boosting,temperature_2m,9679.5975543872,558.8105219625995
+daily,casual,Gradient boosting,relative_humidity_2m,322.01888740671865,86.74470272455771
+daily,casual,Gradient boosting,precipitation,929.6407904268981,131.2716856628425
+daily,casual,Gradient boosting,rain,-3.9959952459956183,18.951401862667343
+daily,casual,Gradient boosting,snowfall,5.196416556271833,3.455610762952526
+daily,casual,Gradient boosting,wind_speed_10m,48.04481089413957,51.4489985006329
+hourly,total,Ridge,weekday,27.58485832951419,4.053874622182016
+hourly,total,Ridge,month,154.34107485664737,7.003924744993716
+hourly,total,Ridge,holiday,24.23265430333663,2.8001886237708673
+hourly,total,Ridge,hour_of_day,2012.6488121346908,33.66550643045284
+hourly,total,Ridge,temperature_2m,1040.1382749425304,9.02685116084393
+hourly,total,Ridge,relative_humidity_2m,224.9712414030521,7.7374553045190035
+hourly,total,Ridge,precipitation,-1.1747358053124572,1.3101994572413356
+hourly,total,Ridge,rain,75.36181998017301,1.6373388088607652
+hourly,total,Ridge,snowfall,2.6466165821117555,0.37544377115883926
+hourly,total,Ridge,wind_speed_10m,28.240242721613278,2.0373801131816753
+hourly,total,Random forest,weekday,528.5850865550962,20.097861269396844
+hourly,total,Random forest,month,63.551581463712886,0.8516854718877465
+hourly,total,Random forest,holiday,11.861512952068324,0.7913735757407646
+hourly,total,Random forest,hour_of_day,2836.128425279398,42.361877020482005
+hourly,total,Random forest,temperature_2m,1174.219146359795,22.177030855724585
+hourly,total,Random forest,relative_humidity_2m,526.3887306377527,13.539393365886264
+hourly,total,Random forest,precipitation,33.75072298302539,1.1647229447509115
+hourly,total,Random forest,rain,15.876633273869857,0.9314810035502603
+hourly,total,Random forest,snowfall,0.10295148293478178,0.008249566329450054
+hourly,total,Random forest,wind_speed_10m,19.453909540049814,2.9277507435988626
+hourly,total,Gradient boosting,weekday,527.0607615583224,17.277047924417165
+hourly,total,Gradient boosting,month,127.11587040269933,8.584674933804589
+hourly,total,Gradient boosting,holiday,33.48260612466688,2.044802346980047
+hourly,total,Gradient boosting,hour_of_day,2698.5573152945826,36.81029708144626
+hourly,total,Gradient boosting,temperature_2m,1248.978258080324,17.801204024309587
+hourly,total,Gradient boosting,relative_humidity_2m,566.9481729796732,22.781119093398228
+hourly,total,Gradient boosting,precipitation,76.02235779296757,2.816790211241361
+hourly,total,Gradient boosting,rain,0.27368849723295624,0.2711871720393248
+hourly,total,Gradient boosting,snowfall,0.39670480802574276,0.23067296113336708
+hourly,total,Gradient boosting,wind_speed_10m,33.57920103140837,3.0112362529750953
+hourly,member,Ridge,weekday,59.225623936176454,5.891392227304454
+hourly,member,Ridge,month,140.12266986129603,5.415579500609319
+hourly,member,Ridge,holiday,32.66583996169957,3.1594651653297263
+hourly,member,Ridge,hour_of_day,1753.857806092497,27.928211318457784
+hourly,member,Ridge,temperature_2m,678.7929665914116,4.86283991442206
+hourly,member,Ridge,relative_humidity_2m,148.92518880826657,6.349573960979463
+hourly,member,Ridge,precipitation,-0.7224414809025348,1.639379938626836
+hourly,member,Ridge,rain,68.02103076085923,0.8371569585857679
+hourly,member,Ridge,snowfall,4.033154952061523,0.5548271616569147
+hourly,member,Ridge,wind_speed_10m,17.751738084556745,1.0515419598274205
+hourly,member,Random forest,weekday,467.1488217160102,18.145010015114295
+hourly,member,Random forest,month,61.3473217722363,1.1853934145010891
+hourly,member,Random forest,holiday,12.719088617000125,1.6086997579156037
+hourly,member,Random forest,hour_of_day,2445.811849734324,35.04325094013994
+hourly,member,Random forest,temperature_2m,766.5623478138871,16.186916017682563
+hourly,member,Random forest,relative_humidity_2m,353.2414455216786,7.579310023356209
+hourly,member,Random forest,precipitation,30.519635375790564,0.7683815929403346
+hourly,member,Random forest,rain,13.86251158964642,0.7961424789680802
+hourly,member,Random forest,snowfall,0.19568089972244707,0.011249684450912276
+hourly,member,Random forest,wind_speed_10m,13.458737768723108,1.9282534317328073
+hourly,member,Gradient boosting,weekday,456.2685854762316,17.3001980892487
+hourly,member,Gradient boosting,month,131.18219977297767,5.087148282685017
+hourly,member,Gradient boosting,holiday,45.49674789226835,2.6759263197294705
+hourly,member,Gradient boosting,hour_of_day,2324.9215992579993,28.944642870118017
+hourly,member,Gradient boosting,temperature_2m,822.3078202613655,10.992433673058224
+hourly,member,Gradient boosting,relative_humidity_2m,388.771402507028,15.827514376802707
+hourly,member,Gradient boosting,precipitation,52.37340808733036,1.2121520848680216
+hourly,member,Gradient boosting,rain,2.575652460808283,0.2534967085254932
+hourly,member,Gradient boosting,snowfall,0.7961788384937336,0.1521605661761846
+hourly,member,Gradient boosting,wind_speed_10m,19.648001984800022,1.574817677071112
+hourly,casual,Ridge,weekday,58.86186097211307,0.8879302431667
+hourly,casual,Ridge,month,13.846633468094467,0.9352639834311339
+hourly,casual,Ridge,holiday,-0.16286581227784608,0.21276765755045157
+hourly,casual,Ridge,hour_of_day,238.1263305094004,3.380035285970824
+hourly,casual,Ridge,temperature_2m,335.77806582310734,4.604064344657884
+hourly,casual,Ridge,relative_humidity_2m,66.5843461254082,0.9554534280581901
+hourly,casual,Ridge,precipitation,0.019580685884784545,0.005375407053215312
+hourly,casual,Ridge,rain,5.287016894490819,0.3495528972889838
+hourly,casual,Ridge,snowfall,0.05941356317291593,0.120401286543798
+hourly,casual,Ridge,wind_speed_10m,7.7131784424939385,0.9845317173088127
+hourly,casual,Random forest,weekday,133.26470317525883,3.1963898490024607
+hourly,casual,Random forest,month,6.7434028834495905,0.6273298678998542
+hourly,casual,Random forest,holiday,3.651792827671028,0.6772557429437475
+hourly,casual,Random forest,hour_of_day,315.3013115531885,5.204857737061572
+hourly,casual,Random forest,temperature_2m,432.6942050118485,8.603749893157019
+hourly,casual,Random forest,relative_humidity_2m,202.3330756898367,6.953444998605213
+hourly,casual,Random forest,precipitation,2.9479920944099547,0.1754269249154288
+hourly,casual,Random forest,rain,2.9403285734369833,0.1841635714368093
+hourly,casual,Random forest,snowfall,0.02506864651301157,0.0026861089224174016
+hourly,casual,Random forest,wind_speed_10m,8.085240938550692,0.4395302897557614
+hourly,casual,Gradient boosting,weekday,159.34318494481542,3.389345621378793
+hourly,casual,Gradient boosting,month,15.23187393493859,1.2353711554711873
+hourly,casual,Gradient boosting,holiday,3.672292744192936,0.6801875559557156
+hourly,casual,Gradient boosting,hour_of_day,385.5699769091663,4.565770370977214
+hourly,casual,Gradient boosting,temperature_2m,420.3226233411642,6.433689400090703
+hourly,casual,Gradient boosting,relative_humidity_2m,142.0759930816905,4.661747879475423
+hourly,casual,Gradient boosting,precipitation,14.10613831933092,1.2395665762921815
+hourly,casual,Gradient boosting,rain,-0.03099979815174265,0.14159407795359252
+hourly,casual,Gradient boosting,snowfall,0.0,0.0
+hourly,casual,Gradient boosting,wind_speed_10m,10.167274825493347,0.7810982030295258
