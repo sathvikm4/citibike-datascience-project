@@ -36,12 +36,18 @@ versions. The original source audits and NOAA comparison are in `results/`.
 
 ## Rebuild the merged datasets from original sources
 
-Use Python 3.11 or later with an internet connection. From this folder:
-
+Use Python 3.11 or later with an internet connection. From this folder: on Windows with PowerShell:
 ```powershell
 python -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
 .venv\Scripts\python citibike_weather.py --cache cache --out rebuilt
+```
+On Linux or macOS:
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python citibike_weather.py --cache cache --out rebuilt
 ```
 
 The first run can require many gigabytes of storage and a long download. The
@@ -49,8 +55,7 @@ cache reuses completed downloads and monthly aggregates. Data comes from the
 24 NYC monthly archives and the January 2026 archive,
 which is checked for rides that started in December 2025. The JC archives are excluded.
 
-In the original workspace, use `--cache ..\work\cache` to reuse downloads
-from the project run. To reproduce the January–July 2024 exploratory outputs, add
+To reproduce the January–July 2024 exploratory outputs, add
 `--explore-through 2024-07 --out pilot` to the script command. This option
 generates merged data, figures, and the NOAA cross-check for the selected
 months. Run without the option for the full chronological model evaluation.
