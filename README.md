@@ -10,8 +10,7 @@ as a possible predictor. The results and figures are generated from source data.
 ## Reproduce the results from the included datasets
 
 Clone the GitHub repository or download its source ZIP and open a terminal at
-the repository root. Use Python 3.11 or later. If the repository is private,
-the course staff will need read access.
+the repository root. Use Python 3.11 or later. 
 
 On Linux, macOS, or a Linux-based course environment:
 
